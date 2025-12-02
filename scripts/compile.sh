@@ -4,8 +4,8 @@ set -e
 script_dir=$(dirname "$0")
 cwd=`pwd`
 
-vtk_release="9.3"
-vtk_debugfix="1"
+vtk_release="9.5"
+vtk_debugfix="2"
 vtk_version="$vtk_release.$vtk_debugfix"
 vtk_dir_prefix="VTK"
 outputdir=$2
